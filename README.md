@@ -1,8 +1,9 @@
+
 <p align="center">
   <img src="./header-gh.gif" alt="Banner" width="100%">
 </p>
 
-<h1 align="center">Hi 👋🏻, I'm Mohammed Sufiyan</h1>
+<h1 align="center">Hi 👋🏻, I'm Sufi</h1>
 
 <h3 align="center">Full Stack Developer & Computer Science Engineer</h3>
 
@@ -14,7 +15,7 @@
 
 <img align="right" src="./astro.png" width="280" alt="Astro Illustration"/>
 
-So here's the coffee ☕ I'm Sufiyan, a Full Stack Developer and Computer Science Engineering student passionate about building modern web applications and exploring new technologies.
+So here's the coffee ☕ I'm Sufi, a Full Stack Developer and Computer Science Engineering student passionate about building modern web applications and exploring new technologies.
 
 I enjoy working across the entire development process, from creating responsive user interfaces to developing backend systems, designing REST APIs, and managing databases.
 
@@ -75,7 +76,7 @@ I'm always experimenting with new technologies, solving problems, and turning id
 <p align="center">
   <em>"Build. Break. Learn. Repeat."</em>
   <br>
-  <sub>— Sufiyan</sub>
+  <sub>— Sufi</sub>
 </p>
 
 <div align="center">
