@@ -1,11 +1,12 @@
+
 name: Update Pac-Man contribution graph
 
 on:
   schedule:
-    - cron: "0 0 * * *"   
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
 
 permissions:
   contents: write
@@ -17,7 +18,7 @@ jobs:
       - name: Generate Pac-Man graph
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: icecoffie
+          github_user_name: Sufi065
 
       - name: Push SVG to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
