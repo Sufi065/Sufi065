@@ -1,16 +1,248 @@
+
+<!-- ========================================= -->
+<!--          SUFIYAN - GITHUB PROFILE          -->
+<!-- ========================================= -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,25:102A56,55:5B21B6,78:991B1B,100:050816&text=MOHAMMED%20SUFIYAN&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CODE%20WITH%20PURPOSE&descSize=13&descAlignY=58&animation=twinkling" />
-
-<a href="https://github.com/Sufi065">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=620&lines=Building+the+web%2C+one+idea+at+a+time.;MERN+Stack+%7C+Full+Stack+Development;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Exploring+AI-powered+applications." alt="Animated introduction" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101827,100:050505&height=190&section=header&text=MOHAMMED%20SUFIYAN&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20AI%20Enthusiast&descSize=14&descAlignY=60&animation=fadeIn" width="100%" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/sufiyan65"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9" /></a>
-<a href="https://sufi-portfolio.onrender.com/"><img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=vercel&logoColor=FCA5A5" /></a>
-<a href="https://github.com/Sufi065"><img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Sufiyan;Full+Stack+Developer;MERN+Stack+Developer;Building+AI-powered+Applications;Turning+Ideas+Into+Reality" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```javascript
+const sufiyan = {
+    name: "Mohammed Sufiyan",
+    role: "Full Stack Developer",
+    location: "India 🇮🇳",
+
+    education: "Computer Science Engineering",
+
+    currentlyLearning: [
+        "Advanced React",
+        "System Design",
+        "AI Integration",
+        "Data Structures & Algorithms"
+    ],
+
+    technologies: {
+        frontend: [
+            "React.js",
+            "JavaScript",
+            "HTML5",
+            "CSS3",
+            "Tailwind CSS",
+            "Bootstrap",
+            "GSAP"
+        ],
+
+        backend: [
+            "Node.js",
+            "Express.js",
+            "REST APIs",
+            "EJS"
+        ],
+
+        database: [
+            "MongoDB",
+            "SQL"
+        ],
+
+        languages: [
+            "C++",
+            "JavaScript"
+        ],
+
+        tools: [
+            "Git",
+            "GitHub",
+            "Postman",
+            "VS Code"
+        ]
+    },
+
+    projects: [
+        "SigmaGPT",
+        "Hipcamp"
+    ],
+
+    interests: [
+        "Full Stack Development",
+        "AI Applications",
+        "Problem Solving",
+        "Open Source"
+    ],
+
+    motto: "Build. Break. Learn. Repeat."
+};
+
+console.log("Let's build something amazing! 🚀");
+```
+
+### 🚀 What I Do
+
+- 💻 Build full-stack web applications using MERN.
+- 🤖 Develop AI-powered applications and integrations.
+- 🌐 Create responsive and interactive user interfaces.
+- ⚡ Work with REST APIs and database architecture.
+- 🧠 Practice Data Structures and Algorithms using C++.
+- 🔥 Constantly explore new technologies and build projects.
+
+---
+
+## 🖥️ Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏕️ Hipcamp
+
+A full-stack camping and outdoor listing application.
+
+**Tech Stack:**
+- Node.js
+- Express.js
+- MongoDB
+- EJS
+- Mapbox
+- Cloudinary
+- Bootstrap
+
+<a href="https://hipcamp.onrender.com/listings">
+<img src="https://img.shields.io/badge/Live%20Demo-Visit-blue?style=for-the-badge&logo=googlechrome" />
+</a>
+
+<a href="https://github.com/Sufi065/Hipcamp">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+<td width="50%">
+
+### 🤖 SigmaGPT
+
+An AI-powered conversational application inspired by modern AI chat platforms.
+
+**Tech Stack:**
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- AI API Integration
+- AWS
+- GitHub Actions
+
+**Features:**
+- AI-powered responses
+- Real-time conversations
+- User and chat data management
+- CI/CD workflow
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔗 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sufiyan65">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Sufi065">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://sufi-portfolio.onrender.com/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## ⚙️ Tech Stack
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,js,html,css" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,gsap" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,ejs" />
+
+### Database & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,cloudflare" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,netlify,render" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sufi065&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sufi065&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sufi065&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sufi065&theme=github-compact&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Sufi065&theme=onestar&no-frame=true&no-bg=true&row=1&column=7" width="100%" />
+
+</div>
+
+---
+
+## 💻 Coding Philosophy
+
+<div align="center">
+
+> "First, solve the problem. Then, write the code."
+
+**Build with passion. Learn continuously. Never stop improving.**
 
 </div>
 
@@ -18,86 +250,12 @@
 
 <div align="center">
 
-### 水の呼吸 · 炎の呼吸
-**WATER × FLAME — FOCUS. BUILD. REPEAT.**
+<img src="https://komarev.com/ghpvc/?username=Sufi065&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" />
 
-</div>
+<br/><br/>
 
-## About
+### ⭐ Thanks for visiting my profile!
 
-I'm **Mohammed Sufiyan**, a full-stack developer who enjoys turning ideas into useful web applications. I work across frontend, backend, databases and AI integrations, and keep sharpening my problem-solving skills with C++ and DSA.
-
-- Building full-stack and AI-powered applications
-- Interested in clean UI, reliable backend systems and practical solutions
-- Always learning, experimenting and shipping projects
-
-## Tech I use
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=cpp,js,html,css,react,nodejs,express,mongodb,mysql,tailwind,bootstrap,gsap,git,github,postman,aws&perline=8" alt="Technology stack" />
-</div>
-
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Hipcamp
-A full-stack listing platform with authentication, image uploads and interactive maps.
-
-**Stack:** Node.js · Express · MongoDB · EJS · Mapbox · Cloudinary
-
-[Live demo ↗](https://hipcamp.onrender.com/listings) · [Source ↗](https://github.com/Sufi065/Hipcamp)
-
-</td>
-<td width="50%" valign="top">
-
-### SigmaGPT
-An AI-powered conversational application with a React interface, backend API and MongoDB chat data.
-
-**Stack:** React · Node.js · Express · MongoDB · AI APIs
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### SalluGPT
-An AI chatbot project with a separate frontend and backend.
-
-[Frontend ↗](https://github.com/Sufi065/SalluGPT-Frontend) · [Backend ↗](https://github.com/Sufi065/SalluGPT-Backend)
-
-</td>
-<td width="50%" valign="top">
-
-### More experiments
-I keep exploring new ideas, building small tools and improving my development skills.
-
-[Explore my repositories ↗](https://github.com/Sufi065?tab=repositories)
-
-</td>
-</tr>
-</table>
-
-## GitHub activity
-
-<div align="center">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Sufi065&show_icons=true&hide_border=true&bg_color=050816&title_color=67E8F9&icon_color=FCA5A5&text_color=E5E7EB&rank_icon=github" alt="GitHub stats" />
-<img width="100%" src="https://streak-stats.demolab.com?user=Sufi065&hide_border=true&background=050816&ring=67E8F9&fire=FCA5A5&currStreakLabel=67E8F9&sideLabels=E5E7EB&dates=94A3B8" alt="GitHub streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sufi065&bg_color=050816&color=E5E7EB&line=67E8F9&point=FCA5A5&area=true&hide_border=true" alt="Contribution activity graph" />
-</div>
-
-## Contribution animation
-
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/Sufi065/Sufi065/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
-</div>
-
-<div align="center">
-
-**Thanks for stopping by. Keep creating.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:050816,35:102A56,70:991B1B,100:050816&animation=twinkling" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101827,100:050505&height=100&section=footer" width="100%" />
 
 </div>
