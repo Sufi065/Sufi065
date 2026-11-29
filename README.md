@@ -1,261 +1,88 @@
 
-<!-- ========================================= -->
-<!--          SUFIYAN - GITHUB PROFILE          -->
-<!-- ========================================= -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/icecoffie/icecoffie/main/header-gh.gif" alt="Banner" width="100%">
+</p>
 
-<div align="center">
+<h1 align="center">Hi 👋🏻, I'm Sufiyan</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101827,100:050505&height=190&section=header&text=MOHAMMED%20SUFIYAN&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20AI%20Enthusiast&descSize=14&descAlignY=60&animation=fadeIn" width="100%" />
+<h3 align="center">Full Stack Developer & Computer Science Engineer</h3>
 
-<br/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Full+Stack+Development;%3E+MERN+Stack+Developer;%3E+AI+Powered+Applications;%3E+Turning+Ideas+Into+Reality" alt="Typing SVG" />
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Sufiyan;Full+Stack+Developer;MERN+Stack+Developer;Building+AI-powered+Applications;Turning+Ideas+Into+Reality" />
+<h2 align="center">🚀 About Me</h2>
 
-</div>
+<img align="right" src="https://raw.githubusercontent.com/icecoffie/icecoffie/main/astro.png" width="280" alt="Astro Illustration"/>
 
----
+So here's the coffee ☕ I'm Sufiyan, a Full Stack Developer and Computer Science Engineering student passionate about building modern web applications and exploring new technologies.
 
-## 👨‍💻 About Me
+I enjoy working across the entire development process, from creating clean and responsive user interfaces to developing backend systems, designing APIs, and managing databases.
 
-```javascript
-const sufiyan = {
-    name: "Mohammed Sufiyan",
-    role: "Full Stack Developer",
-    location: "India 🇮🇳",
+My days basically go: think of an idea → write code → debug → learn something new → improve it → repeat.
 
-    education: "Computer Science Engineering",
+I'm constantly exploring, experimenting, and turning ideas into reality through code, creativity, and a lot of curiosity.
 
-    currentlyLearning: [
-        "Advanced React",
-        "System Design",
-        "AI Integration",
-        "Data Structures & Algorithms"
-    ],
+<br clear="right"/>
 
-    technologies: {
-        frontend: [
-            "React.js",
-            "JavaScript",
-            "HTML5",
-            "CSS3",
-            "Tailwind CSS",
-            "Bootstrap",
-            "GSAP"
-        ],
+<h2 align="center">🤝 Connect</h2>
 
-        backend: [
-            "Node.js",
-            "Express.js",
-            "REST APIs",
-            "EJS"
-        ],
-
-        database: [
-            "MongoDB",
-            "SQL"
-        ],
-
-        languages: [
-            "C++",
-            "JavaScript"
-        ],
-
-        tools: [
-            "Git",
-            "GitHub",
-            "Postman",
-            "VS Code"
-        ]
-    },
-
-    projects: [
-        "SigmaGPT",
-        "Hipcamp"
-    ],
-
-    interests: [
-        "Full Stack Development",
-        "AI Applications",
-        "Problem Solving",
-        "Open Source"
-    ],
-
-    motto: "Build. Break. Learn. Repeat."
-};
-
-console.log("Let's build something amazing! 🚀");
-```
-
-### 🚀 What I Do
-
-- 💻 Build full-stack web applications using MERN.
-- 🤖 Develop AI-powered applications and integrations.
-- 🌐 Create responsive and interactive user interfaces.
-- ⚡ Work with REST APIs and database architecture.
-- 🧠 Practice Data Structures and Algorithms using C++.
-- 🔥 Constantly explore new technologies and build projects.
-
----
-
-## 🖥️ Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏕️ Hipcamp
-
-A full-stack camping and outdoor listing application.
-
-**Tech Stack:**
-- Node.js
-- Express.js
-- MongoDB
-- EJS
-- Mapbox
-- Cloudinary
-- Bootstrap
-
-<a href="https://hipcamp.onrender.com/listings">
-<img src="https://img.shields.io/badge/Live%20Demo-Visit-blue?style=for-the-badge&logo=googlechrome" />
-</a>
-
-<a href="https://github.com/Sufi065/Hipcamp">
-<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" />
-</a>
-
-</td>
-<td width="50%">
-
-### 🤖 SigmaGPT
-
-An AI-powered conversational application inspired by modern AI chat platforms.
-
-**Tech Stack:**
-- React.js
-- Node.js
-- Express.js
-- MongoDB
-- AI API Integration
-- AWS
-- GitHub Actions
-
-**Features:**
-- AI-powered responses
-- Real-time conversations
-- User and chat data management
-- CI/CD workflow
-
-</td>
-</tr>
-</table>
-
----
-
-## 🔗 Connect With Me
-
-<div align="center">
-
+<p align="center">
 <a href="https://www.linkedin.com/in/sufiyan65">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin">
 </a>
-
 <a href="https://github.com/Sufi065">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/github-logo?style=for-the-badge&logo=github&logoColor=white&color=black" alt="github">
 </a>
-
 <a href="https://sufi-portfolio.onrender.com/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/portfolio-logo?style=for-the-badge&logo=googlechrome&logoColor=white&color=%230a77b6" alt="portfolio">
 </a>
+</p>
 
-</div>
+<h2 align="center">💻 Tech Stack</h2>
 
----
+<p align="center">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
+<br><br>
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gsap/gsap-original.svg">
+<br><br>
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudinary/cloudinary-original.svg">
+</p>
 
-## ⚙️ Tech Stack
+<h2 align="center">📊 Contributions</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sufi065&theme=github_dark" alt="Contribution graph" width="100%"/>
+</p>
 
-### Languages
+<h2 align="center">⌘ Commit Activity</h2>
 
-<img src="https://skillicons.dev/icons?i=cpp,js,html,css" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Sufi065/Sufi065/output/pacman-contribution-graph-dark.svg" alt="pacman contribution graph" width="100%">
+</p>
 
-### Frontend Development
+<h2 align="center">⌘ Quote</h2>
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,gsap" />
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,ejs" />
-
-### Database & Cloud
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,cloudflare" />
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,netlify,render" />
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sufi065&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sufi065&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sufi065&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
+<p align="center">
+  <em>"Build. Break. Learn. Repeat."</em>
+  <br>
+  <sub>— Sufiyan</sub>
+</p>
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sufi065&theme=github-compact&hide_border=true&area=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sufi065&theme=onestar&no-frame=true&no-bg=true&row=1&column=7" width="100%" />
-
-</div>
-
----
-
-## 💻 Coding Philosophy
-
-<div align="center">
-
-> "First, solve the problem. Then, write the code."
-
-**Build with passion. Learn continuously. Never stop improving.**
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Sufi065&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" />
-
-<br/><br/>
-
-### ⭐ Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101827,100:050505&height=100&section=footer" width="100%" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3B82F6&height=100&section=footer" width="100%"/>
 </div>
