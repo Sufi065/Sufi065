@@ -1,0 +1,15 @@
+INSTALLATION
+
+1. Open https://github.com/Sufi065/Sufi065
+2. Replace the repository's README.md with the README.md in this package.
+3. Create the folder .github/workflows if it does not exist.
+4. Add snake.yml inside .github/workflows.
+5. Commit both files to the repository's default branch (usually main).
+6. Open the repository's Actions tab and run "Generate contribution snake" once using Run workflow.
+7. After the workflow succeeds, the contribution animation should appear in the profile README. The workflow also runs daily.
+
+NOTES
+- This is an anime-inspired water-and-flame theme, not an official Demon Slayer asset pack.
+- README layout uses fluid-width images and avoids wide tables so it adapts better to phones.
+- GitHub README supports embedded images, not arbitrary JavaScript/CSS. The typing banner and contribution snake are externally generated animations.
+- SigmaGPT is included without a source-code link because a public repository URL was not available in the supplied profile details.
