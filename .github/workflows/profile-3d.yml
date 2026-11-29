@@ -2,8 +2,6 @@
 name: GitHub-Profile-3D-Contrib
 
 on:
-  schedule:
-    - cron: "0 17 * * *"
   workflow_dispatch:
 
 permissions:
@@ -12,22 +10,28 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Generate 3D Contribution Graph
+      - name: Generate 3D contribution graphs
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: Sufi065
 
-      - name: Commit & Push
+      - name: Check generated files
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A profile-3d-contrib/
-          if git commit -m "Update Sufi's 3D contribution graph"; then
-            git push
-          fi
+          echo "Generated SVG files:"
+          ls -lah profile-3d-contrib/
+
+      - name: Commit generated graphs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/
+          git commit -m "generated" || echo "No changes to commit"
+          git push origin HEAD:main
