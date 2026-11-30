@@ -28,9 +28,9 @@ I'm always experimenting with new technologies, solving problems, and turning id
 <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/sufiyan65"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin"></a>
+<a href=""><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin"></a>
 <a href="https://github.com/Sufi065"><img src="https://img.shields.io/badge/github-logo?style=for-the-badge&logo=github&logoColor=white&color=black" alt="github"></a>
-<a href="https://sufi-portfolio.onrender.com/"><img src="https://img.shields.io/badge/portfolio-logo?style=for-the-badge&logo=googlechrome&logoColor=white&color=%23F35369" alt="portfolio"></a>
+<a href=""><img src="https://img.shields.io/badge/portfolio-logo?style=for-the-badge&logo=googlechrome&logoColor=white&color=%23F35369" alt="portfolio"></a>
 </p>
 
 <h2 align="center">💻 Tech Stack</h2>
